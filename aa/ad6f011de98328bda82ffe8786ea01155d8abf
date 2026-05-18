@@ -1,0 +1,72 @@
+EnglishBuddy/Views/Conversation/MessageBubbleView.swift
+  s_1ea1521841f973::t_97514bae590a77 1-104
+EnglishBuddy/Services/Audio/AudioRecorderService.swift
+  s_1ea1521841f973::t_742a379aa5d898 1-17,19-61
+  s_1ea1521841f973::t_e5f6a9e8b08002 18
+README.md
+  s_1ea1521841f973::t_0df0a2b4cfde24 66,68,71-89,91-103
+  s_1ea1521841f973::t_01b5e9545acc3d 1-65,67,69-70,90,104-117
+project.yml
+  s_1ea1521841f973::t_90388f97713f10 35-37
+  s_1ea1521841f973::t_8a899323c56458 1-34,38-61
+EnglishBuddy/ViewModels/ConversationViewModel.swift
+  s_1ea1521841f973::t_c5d669cc7c3b49 1-7,21-38,40-66,68-72,74-81,83-85,101,108-113
+  s_1ea1521841f973::t_da392a2310bc94 8-20,39,67,73,82,86-100,102-107
+EnglishBuddy/Views/MainWindow/MainView.swift
+  s_1ea1521841f973::t_097b5122a71141 1-27
+EnglishBuddy/EnglishBuddy.entitlements
+  s_1ea1521841f973::t_7fed48f6a4f4b6 1-10
+EnglishBuddy/Info.plist
+  s_1ea1521841f973::t_7fed48f6a4f4b6 1-32
+EnglishBuddy/Services/TTS/EspeakTTSAdapter.swift
+  s_1ea1521841f973::t_732b3521a7bd84 1-96
+EnglishBuddy/Views/Components/RecordingControlView.swift
+  s_1ea1521841f973::t_ad80efa361cb1a 1-121
+EnglishBuddy/Views/Scenario/ScenarioListView.swift
+  s_1ea1521841f973::t_a77bd1b3bd6334 1-92
+.gitignore
+  s_1ea1521841f973::t_08999d8b7f71ff 1-28
+EnglishBuddy/Services/ASR/WhisperASRAdapter.swift
+  s_1ea1521841f973::t_a5e9c899bfa66a 1-122
+.gitignore.example
+  s_1ea1521841f973::t_c89755fe4c8d5a 1-12
+EnglishBuddy.xcodeproj/project.pbxproj
+  s_1ea1521841f973::t_e67b49f163d9d0 16-17,24,26,33-34,37,46,99-100,139,175,283,289,297-298
+  s_1ea1521841f973::t_f49ded009dbd08 312-315,459-462
+  s_1ea1521841f973::t_7fed48f6a4f4b6 1-10,12-15,18-23,25,27-32,35-36,38-42,44-45,47-98,101-138,140-174,176-199,201-282,284-288,291-296,299-311,316-458,463-505
+  s_1ea1521841f973::t_6b2f60b9666e77 11,43,200,290
+EnglishBuddy/Services/AI/ClaudeAPIService.swift
+  s_1ea1521841f973::t_6b4f9909e4a6cf 1-3,5-7,18-21,23-123
+  s_1ea1521841f973::t_bd24228f3de880 4,8-17,22
+EnglishBuddy/Services/TTS/SystemTTSAdapter.swift
+  s_1ea1521841f973::t_080572744d32f4 1-60
+EnglishBuddy/Models/LLMConfig.swift
+  s_1ea1521841f973::t_09e36cacbb6a42 1-44
+config.example.json
+  s_1ea1521841f973::t_692045599edf5d 1-4
+EnglishBuddy/Models/Message.swift
+  s_1ea1521841f973::t_e7f6db3d4ad4fd 1-28
+EnglishBuddy/App/EnglishBuddyApp.swift
+  s_1ea1521841f973::t_230b81a477aa9b 1-10
+EnglishBuddy/Models/Scenario.swift
+  s_1ea1521841f973::t_cd9e61d6bdb4de 1-19
+EnglishBuddy/Views/Conversation/ConversationView.swift
+  s_1ea1521841f973::t_eb8b425df25542 1-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.9",
+  "base_commit_sha": "aaad6f011de98328bda82ffe8786ea01155d8abf",
+  "prompts": {},
+  "logical_commit_id": "aaad6f011de98328bda82ffe8786ea01155d8abf",
+  "sessions": {
+    "s_1ea1521841f973": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a031d06-ccd3-404f-9a57-a866f69c7814",
+        "model": "MiniMax-M2.7"
+      },
+      "human_author": "liuyang.marshall <liuyang.marshall@bigo.sg>"
+    }
+  }
+}
