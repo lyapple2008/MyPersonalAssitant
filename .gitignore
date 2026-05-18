@@ -1,0 +1,28 @@
+# Git ignore
+.SELF/
+
+# User configs (contains API keys - DO NOT commit!)
+*.json
+!Package.swift
+!project.yml
+!config.example.json
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Xcode
+*.xcuserstate
+*.xcworkspace
+xcuserdata/
+
+# Build
+build/
+DerivedData/
+
+# Whisper.cpp (if cloned as sibling)
+whisper.cpp/
+
+# eSpeak NG (if cloned as sibling)
+espeak-ng/

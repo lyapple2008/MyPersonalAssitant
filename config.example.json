@@ -1,0 +1,4 @@
+{
+    "baseURL": "https://api.anthropic.com/v1/messages",
+    "apiKey": "your-api-key-here"
+}
